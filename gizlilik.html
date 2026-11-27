@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası · Okut</title>
+<style>
+:root { --bg:#F6F5F0; --surface:#FFFFFF; --text:#15211B; --muted:#56615B; --primary:#1D6B48; --divider:#E3E1D8; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+header { background:var(--primary); color:#fff; padding:20px 16px; }
+header a { color:#fff; text-decoration:none; font-weight:700; font-size:20px; }
+main { max-width:760px; margin:0 auto; padding:24px 16px 48px; }
+nav { display:flex; flex-wrap:wrap; gap:8px 16px; margin-bottom:24px; font-size:15px; }
+nav a { color:var(--primary); }
+h1 { font-size:28px; line-height:1.25; margin:0 0 16px; }
+h2 { font-size:20px; margin:32px 0 8px; }
+a { color:var(--primary); }
+li { margin:6px 0; }
+.table { overflow-x:auto; }
+table { border-collapse:collapse; width:100%; background:var(--surface); font-size:14px; }
+th, td { border:1px solid var(--divider); padding:8px; text-align:left; vertical-align:top; }
+code { background:#EFEEE7; padding:1px 4px; border-radius:4px; }
+footer { color:var(--muted); font-size:14px; border-top:1px solid var(--divider); padding-top:16px; margin-top:32px; }
+</style>
+</head>
+<body>
+<header><a href="index.html">okut</a></header>
+<main>
+<nav><a href="gizlilik.html">Gizlilik Politikası</a> <a href="kullanim-kosullari.html">Kullanım Koşulları</a> <a href="kvkk.html">KVKK Aydınlatma Metni</a></nav>
+<h1>Okut · Gizlilik Politikası</h1>
+<h2>Kısaca</h2>
+<ul>
+<li>Okut'u <strong>hesap açmadan</strong> kullanabilirsin; o durumda verilerin yalnızca telefonunda kalır.</li>
+<li>Alerjen, diyet ve sağlık bilgilerin <strong>varsayılan olarak telefonundan çıkmaz.</strong> Kişisel uyarılar telefonunda hesaplanır.</li>
+<li>Reklam yok, veri satışı yok, üçüncü taraf izleme (tracking) yok.</li>
+</ul>
+<h2>Topladığımız bilgiler</h2>
+<ol>
+<li><strong>Hesapsız kullanımda:</strong> Hiçbir kişisel bilgi sunucularımıza gönderilmez. Okuttuğun barkod, ürün bilgisini getirmek için sunucumuza iletilir ama seninle ilişkilendirilmez. Ürün veritabanımızda yoksa bu barkod, "aranan ama bulunamayan ürünler" listesinde anonim olarak sayılır.</li>
+<li><strong>Apple ile giriş yaparsan (isteğe bağlı):</strong> Apple'ın bize ilettiği e-posta adresi ("E-postamı gizle" seçersen Apple'ın verdiği yönlendirme adresi) ve ilk girişte paylaşırsan adın; tarama geçmişin, listelerin, kaçınma listen ve "iz içerebilir" tercihin hesabında yedeklenir. Şifre tutmayız.</li>
+<li><strong>Sağlık profili yedeği (isteğe bağlı):</strong> Profil'den ayrıca açarsan alerjen, diyet ve sağlık durumu bilgilerin de hesabına yedeklenir. Bu, ayrı bir açık rıza gerektirir; kapattığında buluttaki kopya silinir.</li>
+<li><strong>Okut Premium aboneliği:</strong> Ödemeyi Apple alır; kart bilgilerin bize gelmez. Aboneliğinin durumunu (aktif mi, bitiş tarihi) doğrulamak için RevenueCat hizmetini kullanırız. RevenueCat'e uygulamanın ürettiği rastgele bir kullanıcı kimliği ve Apple satın alma kaydı iletilir; adın, e-postan veya sağlık bilgilerin iletilmez.</li>
+<li><strong>Kamera:</strong> Yalnızca barkodu okumak için; görüntü kaydedilmez, gönderilmez.</li>
+<li><strong>Çevrimdışı mod:</strong> İndirdiğin ürün paketi yalnızca ürün bilgisi içerir, telefonunda kalır.</li>
+</ol>
+<h2>Nerede saklanıyor</h2>
+<p>Hesap verileri Supabase altyapısında, Avrupa Birliği'nde (Frankfurt) saklanır. Abonelik kayıtları RevenueCat (ABD) tarafından işlenir. İletişim şifreli (HTTPS) bağlantıyla yapılır. Her kullanıcı yalnızca kendi verisine erişebilir (satır düzeyi güvenlik).</p>
+<h2>Ürün verisi ve lisanslar</h2>
+<p>Ürün bilgileri Open Food Facts katkıcılarına aittir (Open Database License); ürün görselleri CC BY-SA lisanslıdır. Okut puanı bilgilendirme amaçlıdır, tıbbi tavsiye değildir.</p>
+<h2>Kontrol sende</h2>
+<ul>
+<li>Profil &gt; "Verilerimi indir": tüm verilerini JSON olarak al.</li>
+<li>Profil &gt; "Rızayı geri çek": sağlık bilgilerin silinir.</li>
+<li>Profil &gt; "Bu telefondaki verilerimi sil".</li>
+<li>Profil &gt; "Hesabı sil": hesabın ve buluttaki tüm verilerin kalıcı olarak silinir.</li>
+</ul>
+<h2>Çocuklar</h2>
+<p>Okut 13 yaş altındaki çocuklara yönelik değildir ve onlardan bilerek veri toplamaz. "Çocuk için alışveriş" seçeneği, ebeveynin kendi profilinde kullanılır.</p>
+<h2>Değişiklikler ve iletişim</h2>
+<p>Bu politika değişirse uygulamada duyurulur; sağlık verisini etkileyen değişikliklerde rızan yeniden istenir. Sorular: <strong>e-posta adresi yakında eklenecek</strong> · Veri sorumlusu: <strong>Mehmet ACISU</strong>, İstanbul, Türkiye.</p>
+<footer>Son güncelleme: 2026-11-27 · Okut puanı bilgilendirme amaçlıdır, tıbbi tavsiye değildir.</footer>
+</main>
+</body>
+</html>
