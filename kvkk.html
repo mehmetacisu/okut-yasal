@@ -41,7 +41,9 @@ footer { color:var(--muted); font-size:14px; border-top:1px solid var(--divider)
 <tr><td>Apple'ın ilettiği e-posta adresi (gizli yönlendirme adresi olabilir) ve ilk girişte paylaşırsan adın</td><td>Hesap altyapısında (Supabase Auth, AB)</td><td>Apple ile giriş yaparsan</td></tr>
 <tr><td>Rastgele uygulama kullanıcı kimliği, abonelik durumu ve Apple satın alma kaydı</td><td>RevenueCat (ABD)</td><td>Okut Premium satın alırsan veya geri yüklersen</td></tr>
 <tr><td>Bulunamayan ürünün barkodu</td><td>Sunucularımızda, kişiyle eşleştirilmeden</td><td>Okuttuğun ürün veritabanımızda yoksa</td></tr>
-<tr><td>Ürün önerisi (barkod, ürün adı, marka, miktar, kategori, not)</td><td>Sunucularımızda; Apple ile giriş yaptıysan hesabına bağlı, değilse anonim</td><td>"Ürün öner" formunu gönderdiğinde</td></tr>
+<tr><td>Ürün önerisi (barkod, ürün adı, marka, miktar, kategori, not)</td><td>Sunucularımızda, hesabına bağlı (hesabını silince bağlantı kaldırılır)</td><td>Giriş yapıp "Ürün öner" formunu gönderdiğinde</td></tr>
+<tr><td>Apple yenileme belirteci (yalnızca hesabını silerken Apple'daki bağlantıyı kaldırmak için)</td><td>Sunucularımızda (AB, Frankfurt), hesabın silinene kadar</td><td>Apple ile giriş yaparsan</td></tr>
+<tr><td>IP adresinin geri çevrilemeyen özeti (istek sayacı; adresin kendisi kaydedilmez, kişiyle eşleştirilmez)</td><td>Sunucularımızda, en fazla 24 saat</td><td>Uygulama sunucumuza istek gönderdiğinde</td></tr>
 </table></div>
 <p>Ad-soyad, doğum tarihi, konum, rehber veya fotoğraf toplamayız. Kamera görüntüsü yalnızca barkodu okumak için kullanılır, kaydedilmez ve telefondan çıkmaz.</p>
 <h2>3. Amaçlar ve hukuki sebepler</h2>
@@ -52,7 +54,9 @@ footer { color:var(--muted); font-size:14px; border-top:1px solid var(--divider)
 <li><strong>Hesap (Apple ile giriş) ve yedekleme:</strong> Sözleşmenin ifası.</li>
 <li><strong>Okut Premium aboneliğinin doğrulanması:</strong> Sözleşmenin ifası (KVKK m.5/2-c).</li>
 <li><strong>Bulunamayan ürünlerin sayılması:</strong> Hizmeti geliştirme — meşru menfaat (KVKK m.5/2-f); barkod seninle eşleştirilmez.</li>
-<li><strong>Ürün önerileri:</strong> Önerdiğin ürünü veritabanına eklemek — senin isteğinle, hizmetin sunulması (KVKK m.5/2-c, m.5/2-f).</li>
+<li><strong>Ürün önerileri:</strong> Önerdiğin ürünü veritabanına eklemek — senin isteğinle, hizmetin sunulması (KVKK m.5/2-c, m.5/2-f). Öneri yalnızca giriş yapmış kullanıcıdan kabul edilir ve hesabına bağlı kaydedilir; amaç sahte ve tekrarlı kayıtları önlemektir.</li>
+<li><strong>Kötüye kullanımın önlenmesi (istek sayacı):</strong> Hizmetin güvenliği ve sürekliliği — meşru menfaat (KVKK m.5/2-f). IP adresinin kendisi saklanmaz; günlük değişen, geri çevrilemeyen özeti kullanılır.</li>
+<li><strong>Apple yenileme belirtecinin saklanması:</strong> Hesabını sildiğinde Apple'daki bağlantının da kaldırılabilmesi — sözleşmenin ifası (KVKK m.5/2-c).</li>
 </ul>
 <h2>4. Aktarım</h2>
 <ul>
@@ -66,10 +70,12 @@ footer { color:var(--muted); font-size:14px; border-top:1px solid var(--divider)
 <li>Telefonundaki veriler sen silene kadar telefonunda kalır (Profil &gt; Gizlilik &gt; "Bu telefondaki verilerimi sil").</li>
 <li>Hesabındaki veriler hesabını silene kadar saklanır (Profil &gt; "Hesabı sil"); silme anında tüm hesap verileri kalıcı olarak silinir.</li>
 <li>Sağlık bilgisi rızasını geri çekersen bu bilgiler telefonundan, yedekleme rızasını kapatırsan hesabından silinir.</li>
+<li>Hesabını sildiğinde Apple yenileme belirteci Apple'da iptal edilir ve silinir; ürün önerilerinin hesabınla bağlantısı kaldırılır (önerdiğin ürün bilgisi kimliksiz olarak kalabilir).</li>
+<li>İstek sayacındaki IP özeti en fazla 24 saat tutulur.</li>
 </ul>
 <h2>6. Hakların (KVKK m.11)</h2>
 <p>Kişisel verilerinin işlenip işlenmediğini öğrenme, bilgi talep etme, amacını öğrenme, aktarıldığı kişileri bilme, eksik/yanlışsa düzeltilmesini, silinmesini veya yok edilmesini isteme, itiraz etme ve zararın giderilmesini talep etme hakların vardır. Uygulama içinde: verilerini görüntüleyebilir, "Verilerimi indir" ile dışa aktarabilir, rızalarını geri çekebilir ve hesabını silebilirsin. Diğer talepler için: <strong>okutappdestek@gmail.com</strong>. Başvurular en geç 30 gün içinde ücretsiz yanıtlanır.</p>
-<footer>Son güncelleme: 2026-11-27 · Okut puanı bilgilendirme amaçlıdır, tıbbi tavsiye değildir.</footer>
+<footer>Son güncelleme: 2026-12-17 · Okut puanı bilgilendirme amaçlıdır, tıbbi tavsiye değildir.</footer>
 </main>
 </body>
 </html>

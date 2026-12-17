@@ -37,16 +37,16 @@ footer { color:var(--muted); font-size:14px; border-top:1px solid var(--divider)
 </ul>
 <h2>Topladığımız bilgiler</h2>
 <ol>
-<li><strong>Hesapsız kullanımda:</strong> Hiçbir kişisel bilgi sunucularımıza gönderilmez. Okuttuğun barkod, ürün bilgisini getirmek için sunucumuza iletilir ama seninle ilişkilendirilmez. Ürün veritabanımızda yoksa bu barkod, "aranan ama bulunamayan ürünler" listesinde anonim olarak sayılır.</li>
-<li><strong>Apple ile giriş yaparsan (isteğe bağlı):</strong> Apple'ın bize ilettiği e-posta adresi ("E-postamı gizle" seçersen Apple'ın verdiği yönlendirme adresi) ve ilk girişte paylaşırsan adın; tarama geçmişin, listelerin, kaçınma listen ve "iz içerebilir" tercihin hesabında yedeklenir. Şifre tutmayız.</li>
+<li><strong>Hesapsız kullanımda:</strong> Hiçbir kişisel bilgi sunucularımıza gönderilmez. Okuttuğun barkod, ürün bilgisini getirmek için sunucumuza iletilir ama seninle ilişkilendirilmez. Ürün veritabanımızda yoksa bu barkod, "aranan ama bulunamayan ürünler" listesinde anonim olarak sayılır. Hizmetin kötüye kullanılmasını önlemek için isteğin geldiği IP adresinin geri çevrilemeyen bir özeti, istek sayacı olarak en fazla 24 saat tutulur; adresin kendisi kaydedilmez, özet seninle ya da okuttuğun ürünle ilişkilendirilmez.</li>
+<li><strong>Apple ile giriş yaparsan (isteğe bağlı):</strong> Apple'ın bize ilettiği e-posta adresi ("E-postamı gizle" seçersen Apple'ın verdiği yönlendirme adresi) ve ilk girişte paylaşırsan adın; tarama geçmişin, listelerin, kaçınma listen ve "iz içerebilir" tercihin hesabında yedeklenir. Şifre tutmayız. Hesabını sildiğinde Apple'daki bağlantıyı da kaldırabilmek için Apple'ın verdiği yenileme belirtecini hesabın silinene kadar sunucumuzda saklarız; bu belirteç başka hiçbir amaçla kullanılmaz.</li>
 <li><strong>Sağlık profili yedeği (isteğe bağlı):</strong> Profil'den ayrıca açarsan alerjen, diyet ve sağlık durumu bilgilerin de hesabına yedeklenir. Bu, ayrı bir açık rıza gerektirir; kapattığında buluttaki kopya silinir.</li>
 <li><strong>Okut Premium aboneliği:</strong> Ödemeyi Apple alır; kart bilgilerin bize gelmez. Aboneliğinin durumunu (aktif mi, bitiş tarihi) doğrulamak için RevenueCat hizmetini kullanırız. RevenueCat'e uygulamanın ürettiği rastgele bir kullanıcı kimliği ve Apple satın alma kaydı iletilir; adın, e-postan veya sağlık bilgilerin iletilmez.</li>
 <li><strong>Kamera:</strong> Yalnızca barkodu okumak için; görüntü kaydedilmez, gönderilmez.</li>
 <li><strong>Çevrimdışı mod:</strong> İndirdiğin ürün paketi yalnızca ürün bilgisi içerir, telefonunda kalır.</li>
-<li><strong>Ürün önerisi (isteğe bağlı):</strong> "Ürün öner" formunu gönderirsen yalnızca formdaki bilgiler (barkod, ürün adı, marka, miktar, kategori, not) sunucumuza kaydedilir. Apple ile giriş yaptıysan öneri hesabına bağlanır (hesabını silince bağlantı kaldırılır); yapmadıysan anonimdir. Sağlık, alerjen ve diyet bilgilerin gönderilmez. Nota kişisel bilgi yazmamanı rica ederiz.</li>
+<li><strong>Ürün önerisi (isteğe bağlı, giriş gerekir):</strong> Öneri göndermek için Apple ile giriş yapman gerekir; sahte ve tekrarlı kayıtları önlemek için önerileri yalnızca giriş yapmış kullanıcılardan alıyoruz (günde en fazla 20 öneri). "Ürün öner" formunu gönderirsen yalnızca formdaki bilgiler (barkod, ürün adı, marka, miktar, kategori, not) sunucumuza, hesabına bağlı olarak kaydedilir. Hesabını silince bu bağlantı kaldırılır; önerdiğin ürün bilgisi kimliksiz olarak kalabilir. Sağlık, alerjen ve diyet bilgilerin gönderilmez. Nota kişisel bilgi yazmamanı rica ederiz.</li>
 </ol>
 <h2>Nerede saklanıyor</h2>
-<p>Hesap verileri Supabase altyapısında, Avrupa Birliği'nde (Frankfurt) saklanır. Abonelik kayıtları RevenueCat (ABD) tarafından işlenir. İletişim şifreli (HTTPS) bağlantıyla yapılır. Her kullanıcı yalnızca kendi verisine erişebilir (satır düzeyi güvenlik).</p>
+<p>Hesap verileri Supabase altyapısında, Avrupa Birliği'nde (Frankfurt) saklanır. Abonelik kayıtları RevenueCat (ABD) tarafından işlenir. İletişim şifreli (HTTPS) bağlantıyla yapılır. Her kullanıcı yalnızca kendi verisine erişebilir (satır düzeyi güvenlik). Telefonundaki sağlık profilin ve oturum bilgin cihazda şifreli saklanır; şifreleme anahtarı telefonunun güvenli deposunda (Anahtar Zinciri) durur.</p>
 <h2>Ürün verisi ve lisanslar</h2>
 <p>Ürün bilgileri Open Food Facts katkıcılarına aittir (Open Database License); ürün görselleri CC BY-SA lisanslıdır. Okut puanı bilgilendirme amaçlıdır, tıbbi tavsiye değildir.</p>
 <h2>Kontrol sende</h2>
@@ -60,7 +60,7 @@ footer { color:var(--muted); font-size:14px; border-top:1px solid var(--divider)
 <p>Okut 13 yaş altındaki çocuklara yönelik değildir ve onlardan bilerek veri toplamaz. "Çocuk için alışveriş" seçeneği, ebeveynin kendi profilinde kullanılır.</p>
 <h2>Değişiklikler ve iletişim</h2>
 <p>Bu politika değişirse uygulamada duyurulur; sağlık verisini etkileyen değişikliklerde rızan yeniden istenir. Sorular: <strong>okutappdestek@gmail.com</strong> · Veri sorumlusu: <strong>Mehmet ACISU</strong>, İstanbul, Türkiye.</p>
-<footer>Son güncelleme: 2026-11-27 · Okut puanı bilgilendirme amaçlıdır, tıbbi tavsiye değildir.</footer>
+<footer>Son güncelleme: 2026-12-17 · Okut puanı bilgilendirme amaçlıdır, tıbbi tavsiye değildir.</footer>
 </main>
 </body>
 </html>
